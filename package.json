@@ -1,7 +1,7 @@
 {
   "name": "@tradejs/strategy-trend-pullback",
   "version": "0.1.2",
-  "description": "EMA trend continuation after a timed RSI pullback and candle close confirmation for TradeJS.",
+  "description": "Looks for an hourly trend to resume after a pullback.",
   "type": "module",
   "packageManager": "yarn@4.13.0",
   "engines": {

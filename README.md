@@ -1,5 +1,10 @@
 # TrendPullback
 
+TrendPullback ждёт откат внутри часового тренда. Сигнал появляется, когда цена
+начинает двигаться обратно в сторону тренда.
+
+[Описание, настройки и пример бэктеста в маркетплейсе TradeJS](https://tradejs.dev/marketplace/trend-pullback).
+
 `@tradejs/strategy-trend-pullback` содержит самостоятельную стратегию `TrendPullback` для TradeJS. Она ждёт откат внутри установленного тренда и входит после подтверждения закрытой свечой. Пакет экспортирует `strategyEntries`, `TrendPullbackStrategyDefinition` и отдельные конфигурации `trendPullback1hConfig` и `trendPullback15m1hConfig`.
 
 ## Правила
